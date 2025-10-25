@@ -1,0 +1,6 @@
+streamlit
+langchain
+chromadb
+huggingface-hub
+python-docx
+PyPDF2
